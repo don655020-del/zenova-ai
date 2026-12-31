@@ -5,7 +5,8 @@ workflows:
     instance_type: mac_mini_m2
     environment:
       flutter: stable
-    scripts:
+    scripts:      - name: Generate Android project
+        script: flutter create .
       - name: Get Flutter packages
         script: flutter pub get
       - name: Build Android APK
